@@ -30,7 +30,7 @@ Enterprise document AI and platforms. Private org repos.
 
 ---
 
-### Personal projects
+### [Personal projects](https://www.dimitrispalamidas.com)
 
 | Project | Description | Links |
 | --- | --- | --- |
