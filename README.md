@@ -19,7 +19,7 @@ Enterprise document AI and platforms. Private org repos.
 
 ---
 
-### Freelance and client products
+### Client & collaborative products
 
 | Project | Description | Links |
 | --- | --- | --- |
